@@ -1,0 +1,26 @@
+===============================================
+INSTRUCCIONES PARA EJECUTAR
+===============================================
+
+PASO 1: Abre terminal
+→ En Visual Studio Code: Menú Terminal → New Terminal
+
+---
+
+PASO 2: Copia y pega ESTO en la terminal
+———————————————————————————————————————————————
+.\.venv\Scripts\Activate.ps1
+———————————————————————————————————————————————
+
+---
+
+PASO 3: Copia y pega ESTO en la terminal
+———————————————————————————————————————————————
+& ".\.venv\Scripts\python.exe" .\lexical_analyzer.py .\sample.src
+———————————————————————————————————————————————
+
+---
+
+LISTO. Verás la tabla de lexemas y tokens.
+
+---
